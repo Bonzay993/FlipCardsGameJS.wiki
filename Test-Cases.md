@@ -6,6 +6,8 @@
 - **Test Case 1.2:** Confirm that all interactive elements (buttons) are clickable and responsive.
 - **Test Case 1.3:** Validate that the "Start Game" button initializes the game and hides the menu.
 
+![Example GIF](https://github.com/Bonzay993/FlipCardsGameJS/blob/main/testcases/gifs/game-initialisation.gif)
+
 ### 2. Audio Functionality
 - **Test Case 2.1:** Verify that the background music plays when toggled on.
 - **Test Case 2.2:** Check that clicking the "Music" button toggles the audio state between "On" and "Off".
@@ -18,6 +20,7 @@
 - **Test Case 3.3:** Confirm that the correct actions occur when a match is found (e.g., cards disappear, sound plays).
 - **Test Case 3.4:** Check that the game over condition is triggered when the timer runs out.
 - **Test Case 3.5:** Validate the correct functionality of the high score system (e.g., updating, storing in local storage).
+![Example GIF](https://github.com/Bonzay993/FlipCardsGameJS/blob/main/testcases/gifs/game-mechanics.gif)
 
 ### 4. Pop-up Handling
 - **Test Case 4.1:** Verify that the initial welcome popup appears correctly.
@@ -27,6 +30,7 @@
 ### 5. Responsive Design
 - **Test Case 5.1:** Check that the game layout adjusts correctly on different screen sizes (desktop, tablet, mobile).
 - **Test Case 5.2:** Validate that all game elements (e.g., buttons, grid) are usable and visually appropriate on various devices.
+![Example GIF](https://github.com/Bonzay993/FlipCardsGameJS/blob/main/testcases/gifs/resposiveness.gif)
 
 ### 6. Error Handling
 - **Test Case 6.1:** Ensure that the game gracefully handles cases where audio files fail to load.
