@@ -30,7 +30,7 @@
 ### 5. Responsive Design
 - **Test Case 5.1:** Check that the game layout adjusts correctly on different screen sizes (desktop, tablet, mobile).
 - **Test Case 5.2:** Validate that all game elements (e.g., buttons, grid) are usable and visually appropriate on various devices.
-![Example GIF](https://github.com/Bonzay993/FlipCardsGameJS/blob/main/testcases/gifs/resposiveness.gif)
+![Example GIF](https://github.com/Bonzay993/FlipCardsGameJS/blob/main/testcases/gifs/responsiveness.gif)
 
 ### 6. Error Handling
 - **Test Case 6.1:** Ensure that the game gracefully handles cases where audio files fail to load.
